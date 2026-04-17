@@ -1,0 +1,45 @@
+[    0.000000] Linux version 5.15.0-82-generic (buildd@lcy02-amd64-077) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #91-Ubuntu SMP Mon Aug 14 14:14:14 UTC 2023
+[    0.000000] Command line: BOOT_IMAGE=/boot/vmlinuz-5.15.0-82-generic root=UUID=1234 did=1 ro quiet splash vt.handoff=7
+[    0.000000] KERNEL supported cpus:
+[    0.000000]   Intel GenuineIntel
+[    0.000000]   AMD AuthenticAMD
+[    0.145321] ACPI: Added _OSI(Module Device)
+[    0.145321] ACPI: Added _OSI(Processor Device)
+[    0.285829] pci 0000:00:00.0: [8086:9b44] type 00 class 0x060000
+[    1.492012] USB Mass Storage support registered.
+[    2.102381] EXT4-fs (sda1): INFO: recovery required on readonly filesystem
+[    2.102551] EXT4-fs (sda1): write access will be enabled during recovery
+[    2.381292] EXT4-fs (sda1): recovery complete
+[    2.382012] EXT4-fs (sda1): mounted filesystem with ordered data mode. Opts: (null). Quota mode: none.
+[    3.159203] systemd[1]: Inserted module 'autofs4'
+[    3.892011] e1000e 0000:00:1f.6 enp0s31f6: renamed from eth0
+[    4.192023] warning: CPU frequency scaling governor 'performance' not available
+[    5.589123] input: HDA Intel PCH Front Headphone as /devices/pci0000:00/0000:00:1f.3/sound/card0/input15
+[    6.102834] FAT-fs (nvme0n1p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[    7.491203] iwlwifi 0000:00:14.3: ERROR: Firmware failed to load
+[    7.501923] iwlwifi 0000:00:14.3: fail to load firmware
+[    8.102934] NetworkManager[843]: <warn>  [1697204812.1934] device (wlp0s20f3): wifi-scan: failed to get bss list
+[    9.593812] CPU: 2 PID: 1243 Comm: kworker/2:1 Tainted: G        W         5.15.0-82-generic #91-Ubuntu
+[    9.593813] Hardware name: Dell Inc. XPS 13 9300/07G0M1, BIOS 1.5.0 06/15/2021
+[    9.593814] Workqueue: events fb_flashtask
+[    9.593817] RIP: 0010:panic+0x0/0x1
+[    9.593821] Code: Bad RIP value.
+[    9.593822] RSP: 0018:ffffa02b404d3e20 EFLAGS: 00010246
+[   10.491283] kernel BUG at fs/ext4/inode.c:3494!
+[   10.491285] invalid opcode: 0000 [#1] SMP PTI
+[   11.192834] Out of memory: Killed process 3110 (chrome) total-vm:4512900kB, anon-rss:2104320kB, file-rss:0kB, shmem-rss:2048kB
+[   12.593812] eth0: port 1(veth0) entered blocking state
+[   13.192834] eth0: error: link down
+[   14.502931] sd 0:0:0:0: [sda] WARNING: disk space running critically low
+[   15.192843] EXT4-fs error (device sda1): ext4_journal_check_start:83: Detected aborted journal
+[   16.593812] NVRM: A GPU crash dump has been created. If possible, please run
+[   17.102834] NVRM: nvidia-bug-report.sh and send the output to linux-bugs@nvidia.com.
+[   18.491203] nvidia-nvlink: Nvlink Core is being initialized, major device number 237
+[   19.102934] traps: my_faulty_app[4523] general protection fault ip:7f9a1b2c3d4e sp:7ffe1a2b3c40 error:0 in libc-2.31.so
+[   20.192834] segmentation fault (core dumped) in process 4523
+[   21.502931] rcu: INFO: rcu_preempt detected stalls on CPUs/tasks:
+[   21.502934] rcu: 	0-...!: (1 GPs behind) idle=8f5/1/0x4000000000000000 softirq=4289/4289 fqs=3018 
+[   22.491203] Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+[   23.102834] net_ratelimit: 400 callbacks suppressed
+[   23.102836] drop_monitor: network performance degraded, high dropping rate detected
+[   24.593812] info: task systemd-journal:402 blocked for more than 120 seconds.

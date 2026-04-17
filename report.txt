@@ -1,0 +1,42 @@
+==================================================
+      OS Crash Analyzer - Summary Report
+==================================================
+
+--- SUMMARY ---
+Total Lines Processed : 45
+Total Errors          : 11
+Total Warnings        : 4
+Critical/Crashes      : 5
+Performance Issues    : 3
+
+--- CRITICAL ISSUES / CRASHES ---
+[CRITICAL] [    9.593817] RIP: 0010:panic+0x0/0x1
+[CRITICAL] [   10.491283] kernel BUG at fs/ext4/inode.c:3494!
+[CRITICAL] [   17.102834] NVRM: nvidia-bug-report.sh and send the output to linux-bugs@nvidia.com.
+[CRITICAL] [   19.102934] traps: my_faulty_app[4523] general protection fault ip:7f9a1b2c3d4e sp:7ffe1a2b3c40 error:0 in libc-2.31.so
+[CRITICAL] [   20.192834] segmentation fault (core dumped) in process 4523
+
+--- ERRORS ---
+[ERROR] [    7.491203] iwlwifi 0000:00:14.3: ERROR: Firmware failed to load
+[ERROR] [    7.501923] iwlwifi 0000:00:14.3: fail to load firmware
+[ERROR] [    8.102934] NetworkManager[843]: <warn>  [1697204812.1934] device (wlp0s20f3): wifi-scan: failed to get bss list
+[ERROR] [    9.593817] RIP: 0010:panic+0x0/0x1
+[ERROR] [   10.491283] kernel BUG at fs/ext4/inode.c:3494!
+[ERROR] [   11.192834] Out of memory: Killed process 3110 (chrome) total-vm:4512900kB, anon-rss:2104320kB, file-rss:0kB, shmem-rss:2048kB
+[ERROR] [   13.192834] eth0: error: link down
+[ERROR] [   15.192843] EXT4-fs error (device sda1): ext4_journal_check_start:83: Detected aborted journal
+[ERROR] [   17.102834] NVRM: nvidia-bug-report.sh and send the output to linux-bugs@nvidia.com.
+[ERROR] [   19.102934] traps: my_faulty_app[4523] general protection fault ip:7f9a1b2c3d4e sp:7ffe1a2b3c40 error:0 in libc-2.31.so
+[ERROR] [   20.192834] segmentation fault (core dumped) in process 4523
+
+--- PERFORMANCE ISSUES ---
+[PERF] [    4.192023] warning: CPU frequency scaling governor 'performance' not available
+[PERF] [   23.102836] drop_monitor: network performance degraded, high dropping rate detected
+[PERF] [   24.593812] info: task systemd-journal:402 blocked for more than 120 seconds.
+
+--- WARNINGS ---
+[WARN] [    4.192023] warning: CPU frequency scaling governor 'performance' not available
+[WARN] [   14.502931] sd 0:0:0:0: [sda] WARNING: disk space running critically low
+[WARN] [   23.102836] drop_monitor: network performance degraded, high dropping rate detected
+[WARN] [   24.593812] info: task systemd-journal:402 blocked for more than 120 seconds.
+

@@ -1,0 +1,25 @@
+[ 0.123456] Linux version 5.15.0 (buildd@lcy02-amd64) [ 0.234567] ACPI:
+Power Button [PWRB] [ 1.345678] CPU0: Core temperature above threshold,
+cpu clock throttled [ 2.456789] EXT4-fs (sda1): mounted filesystem with
+ordered data mode [ 3.567890] usb 1-1: new high-speed USB device number
+2 using xhci_hcd
+
+[ 5.678901] WSL ERROR: CheckConnection: getaddrinfo() failed: -5 [
+6.789012] kernel: WARNING: CPU: 0 PID: 1 at kernel/sched/core.c:1234 [
+7.890123] kernel panic - not syncing: Fatal exception [ 8.901234]
+segmentation fault at 0 ip 00007f8b error 4 in libc.so [ 9.012345] Out
+of memory: Kill process 1234 (python) score 987
+
+[ 10.123456] TCP: eth0: Driver has suspect GRO implementation, TCP
+performance may be compromised [ 11.234567] CPU usage high: 95% detected
+[ 12.345678] Memory leak suspected in process node [ 13.456789] Disk
+write failure on sda1
+
+[ 14.567890] systemd[1]: Started Journal Service [ 15.678901] Bluetooth:
+hci0: unexpected event [ 16.789012] audit: type=1400
+audit(1234567890.123:1): apparmor=“STATUS” [ 17.890123] network: link up
+on eth0
+
+[ 18.901234] WARNING: Deprecated API usage detected [ 19.012345] error:
+failed to initialize graphics driver [ 20.123456] fail: unable to mount
+backup disk
